@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Navbar from "./components/NavBar.jsx";
+import Intro from "./components/Intro.jsx";
 
 function App() {
   const [theme, setTheme] = useState(
@@ -18,6 +19,7 @@ function App() {
     <div className="min-h-screen bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
       <main>
+        <Intro />
         {/*
         <About />
         <Skills />
