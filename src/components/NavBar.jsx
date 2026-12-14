@@ -6,7 +6,7 @@ function Navbar({ theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b bg-white dark:border-mist-900 dark:bg-orange-950">
+    <header className="top-0 z-40 border-b bg-white dark:border-mist-900 dark:bg-orange-950">
       <nav className="mx-auto flex max-w-5xl items-center justify-between p-4">
         <a href="#home" className="text-2xl font-bold dark:text-amber-400">
           <span className="text-amber-600 dark:text-amber-400">
