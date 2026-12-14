@@ -6,6 +6,7 @@ export const profileData = {
 export const skills = {};
 export const projects = [];
 export const contactItems = {};
+
 export const socialLinks = {
   github: "https://github.com/jaspermakinano",
   linkedin: "https://www.linkedin.com/in/jasper-makinano-94a06037a/",
