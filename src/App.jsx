@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Navbar from "./components/NavBar.jsx";
 import Intro from "./components/Intro.jsx";
 import Skills from "./components/Skill.jsx";
+import Project from "./components/Projects.jsx";
 
 function App() {
   const [theme, setTheme] = useState(
@@ -22,12 +23,12 @@ function App() {
       <main>
         <Intro />
         <Skills />
+        <Project />
         {/*
-        <About />
         
-        <Projects />
+        
         <GitHubRepo />
-        <Contact /> */}
+         */}
       </main>
       {/* <Footer /> */}
     </div>
