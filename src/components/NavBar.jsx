@@ -6,7 +6,7 @@ function Navbar({ theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b bg-white dark:border-mist-900 dark:bg-orange-900">
+    <header className="top-0 z-40 border-b bg-white dark:border-mist-900 dark:bg-orange-950">
       <nav className="mx-auto flex max-w-5xl items-center justify-between p-4">
         <a href="#home" className="text-2xl font-bold dark:text-amber-400">
           <span className="text-amber-600 dark:text-amber-400">
@@ -20,7 +20,7 @@ function Navbar({ theme, onToggleTheme }) {
         {/* desktop linj */}
         <ul className="hidden gap-6 md:flex">
           {navLinks.map(({ id, label, href }) => (
-            <li key={id}>
+            <li key={id} className="items-center">
               <a
                 href={href}
                 className="hover:text-amber-600 dark:text-amber-400 dark:hover:text-amber-300"

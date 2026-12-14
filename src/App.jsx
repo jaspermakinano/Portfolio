@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import Navbar from "./components/NavBar.jsx";
 import Intro from "./components/Intro.jsx";
+import Skills from "./components/Skill.jsx";
 
 function App() {
   const [theme, setTheme] = useState(
@@ -20,9 +21,10 @@ function App() {
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
       <main>
         <Intro />
+        <Skills />
         {/*
         <About />
-        <Skills />
+        
         <Projects />
         <GitHubRepo />
         <Contact /> */}
