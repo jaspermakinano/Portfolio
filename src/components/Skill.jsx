@@ -8,7 +8,7 @@ function Skills() {
         {skills.map(({ id, name }) => (
           <li
             key={id}
-            className="cursor-pointer border px-3 py-1 transition-colors hover:bg-amber-600 hover:text-white dark:border-gray-700 dark:hover:bg-amber-400 dark:hover:text-gray-950"
+            className="cursor-pointer rounded-full border px-3 py-1 transition-colors hover:bg-amber-600 hover:text-white dark:border-gray-700 dark:hover:bg-amber-400 dark:hover:text-gray-950"
           >
             {name}
           </li>

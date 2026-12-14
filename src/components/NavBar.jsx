@@ -32,12 +32,12 @@ function Navbar({ theme, onToggleTheme }) {
         </ul>
 
         <div className="flex items-center gap-2">
-          <button onClick={onToggleTheme} className="border px-3 py-1">
-            {theme === "dark" ? "Light" : "Dark"}
+          <button onClick={onToggleTheme} className="rounded-fill px-3 py-1">
+            {theme === "dark" ? "☀️" : "🌙"}
           </button>
           <button
             onClick={() => setMenuOpen((open) => !open)}
-            className="border px-3 py-1 md:hidden"
+            className="px-3 py-1 md:hidden dark:text-amber-400"
             aria-expanded={menuOpen}
           >
             Menu

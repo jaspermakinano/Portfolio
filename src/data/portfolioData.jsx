@@ -11,11 +11,32 @@ export const skills = [
   { id: 5, name: "MySQL" },
   { id: 6, name: "Java" },
 ];
-export const projects = [];
+export const projects = [
+  {
+    id: 1,
+    title: "WebProg-react_tailwind",
+    description: "React Implementation of USERDES Project.",
+    category: "Web",
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/jaspermakinano/WEBPROG-react_tailwind",
+    demo: "https://jaspermakinano.github.io/WEBPROG-react_tailwind/",
+  },
+  {
+    id: 2,
+    title: "USERDES Project",
+    description:
+      "UI/UX design and prototyping for a user-centered design project.",
+    category: "UI/UX",
+    tags: ["Figma", "Prototyping"],
+    github: "https://jaspermakinano.github.io/WEBPROG-react_tailwind/",
+    demo: "#",
+  },
+];
 export const contactItems = {};
 
 export const socialLinks = {
   github: "https://github.com/jaspermakinano",
   linkedin: "https://www.linkedin.com/in/jasper-makinano-94a06037a/",
-  email: "jaspermakinano1@gmail.com",
+  email: "jamakinano@student.apc.edu.ph",
+  facebook: "https://www.facebook.com/jasper.makinano.1",
 };
