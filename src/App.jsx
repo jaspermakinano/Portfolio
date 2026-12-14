@@ -1,10 +1,31 @@
-import NavBar from "./components/NavBar";
+import { useEffect, useState } from "react";
+import Navbar from "./components/NavBar.jsx";
+
 function App() {
+  const [theme, setTheme] = useState(
+    () => localStorage.getItem("theme") ?? "dark",
+  );
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", theme === "dark");
+    localStorage.setItem("theme", theme);
+  }, [theme]);
+
+  const toggleTheme = () =>
+    setTheme((current) => (current === "dark" ? "light" : "dark"));
+
   return (
-    <div className="">
+    <div className="min-h-screen bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+      <Navbar theme={theme} onToggleTheme={toggleTheme} />
       <main>
-        <NavBar />
+        {/*
+        <About />
+        <Skills />
+        <Projects />
+        <GitHubRepo />
+        <Contact /> */}
       </main>
+      {/* <Footer /> */}
     </div>
   );
 }
