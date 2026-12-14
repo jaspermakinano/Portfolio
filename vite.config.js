@@ -8,4 +8,9 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  server: {
+    host: true, // Exposes the server to the Codespaces port forwarder
+    port: 5173,
+  },
+
 })

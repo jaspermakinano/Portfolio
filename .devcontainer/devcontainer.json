@@ -1,0 +1,31 @@
+{
+  "name": "React Vite Portfolio",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "npm install",
+  "forwardPorts":,
+  "portsAttributes": {
+    "5173": {
+      "label": "Vite Dev Server",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode",
+        "oxc.oxc-vscode"
+      ],
+      "settings": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+        "tailwindCSS.includeLanguages": {
+          "javascript": "javascript",
+          "javascriptreact": "javascriptreact",
+          "typescript": "typescript",
+          "typescriptreact": "typescriptreact"
+        }
+      }
+    }
+  }
+}
