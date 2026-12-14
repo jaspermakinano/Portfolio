@@ -1,21 +1,30 @@
 import { useState } from "react";
 import { navLinks } from "../data/navLinks";
+import { profileData } from "../data/portfolioData.jsx";
 
 function Navbar({ theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b bg-white dark:border-gray-700 dark:bg-orange-900">
+    <header className="sticky top-0 z-40 border-b bg-white dark:border-mist-900 dark:bg-orange-900">
       <nav className="mx-auto flex max-w-5xl items-center justify-between p-4">
         <a href="#home" className="text-2xl font-bold dark:text-amber-400">
-          Jasper Makinano
+          <span className="text-amber-600 dark:text-amber-400">
+            {profileData.name.split(" ")[0]}{" "}
+          </span>
+          <span className="text-black dark:text-white">
+            {profileData.name.split(" ")[1]}
+          </span>
         </a>
 
         {/* desktop linj */}
         <ul className="hidden gap-6 md:flex">
           {navLinks.map(({ id, label, href }) => (
             <li key={id}>
-              <a href={href} className="dark:text-amber-400">
+              <a
+                href={href}
+                className="hover:text-amber-600 dark:text-amber-400 dark:hover:text-amber-300"
+              >
                 {label}
               </a>
             </li>
@@ -23,18 +32,13 @@ function Navbar({ theme, onToggleTheme }) {
         </ul>
 
         <div className="flex items-center gap-2">
-          <button
-            onClick={onToggleTheme}
-            className="border px-3 py-1"
-            aria-label="Toggle theme"
-          >
+          <button onClick={onToggleTheme} className="border px-3 py-1">
             {theme === "dark" ? "Light" : "Dark"}
           </button>
           <button
             onClick={() => setMenuOpen((open) => !open)}
             className="border px-3 py-1 md:hidden"
             aria-expanded={menuOpen}
-            aria-label="Toggle menu"
           >
             Menu
           </button>
