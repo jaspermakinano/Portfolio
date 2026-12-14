@@ -34,9 +34,17 @@ export const projects = [
 ];
 export const contactItems = {};
 
-export const socialLinks = {
-  github: "https://github.com/jaspermakinano",
-  linkedin: "https://www.linkedin.com/in/jasper-makinano-94a06037a/",
-  email: "jamakinano@student.apc.edu.ph",
-  facebook: "https://www.facebook.com/jasper.makinano.1",
-};
+export const socialLinks = [
+  { id: 1, name: "GitHub", url: "https://github.com/jaspermakinano" },
+  {
+    id: 2,
+    name: "LinkedIn",
+    url: "https://www.linkedin.com/in/jasper-makinano-94a06037a/",
+  },
+  { id: 3, name: "Email", url: "mailto:jamakinano@student.apc.edu.ph" },
+  {
+    id: 4,
+    name: "Facebook",
+    url: "https://www.facebook.com/jasper.makinano.30.09.07/",
+  },
+];

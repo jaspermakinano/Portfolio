@@ -3,7 +3,7 @@ import Navbar from "./components/NavBar.jsx";
 import Intro from "./components/Intro.jsx";
 import Skills from "./components/Skill.jsx";
 import Project from "./components/Projects.jsx";
-
+import Footer from "./components/footer.jsx";
 function App() {
   const [theme, setTheme] = useState(
     () => localStorage.getItem("theme") ?? "dark",
@@ -24,13 +24,8 @@ function App() {
         <Intro />
         <Skills />
         <Project />
-        {/*
-        
-        
-        <GitHubRepo />
-         */}
       </main>
-      {/* <Footer /> */}
+      <Footer />
     </div>
   );
 }
