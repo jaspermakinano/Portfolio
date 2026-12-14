@@ -3,7 +3,14 @@ export const profileData = {
   role: "BSIT Student & Web Developer",
   tagline: "Building responsive and user-friendly web applications.",
 };
-export const skills = {};
+export const skills = [
+  { id: 1, name: "HTML/CSS" },
+  { id: 2, name: "JavaScript" },
+  { id: 3, name: "React" },
+  { id: 4, name: "Python" },
+  { id: 5, name: "MySQL" },
+  { id: 6, name: "Java" },
+];
 export const projects = [];
 export const contactItems = {};
 
